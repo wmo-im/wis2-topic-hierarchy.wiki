@@ -16,9 +16,9 @@ Levels 1-8 are managed by the TT-WISMD...
 
 Name | Domain specific communities
 -- | --
-|weather | TT-NWPMD (?)
-|climate | climate |
-| hydrology | hydrology |
+|weather | TT-NWPMD, (?)
+|climate | 
+| hydrology | |
 | atmospheric-composition |
 | cryosphere |
 | ocean |

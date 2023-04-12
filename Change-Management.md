@@ -23,13 +23,14 @@ WTH domain specific vocabularies (level 9 and beyond) are determined by various 
 
 ### Domain specific vocabulary teams
 
-Name | Domain specific communities
--- | --
-|weather | TT-NWPMD, (?)
-|climate | 
-| hydrology | TT-W2FH|
-| atmospheric-composition | ET-ACDM
-| cryosphere |
-| ocean |
-| space-weather |
+Name | Sub-discipline | Relative group
+-- | -- | --
+|weather | predictions | TT-NWPMD, (?)
+|weather | advisories-warnings | 
+|climate | |
+| hydrology | |TT-W2FH|
+| atmospheric-composition | |ET-ACDM
+| cryosphere | |
+| ocean | |
+| space-weather | |
 

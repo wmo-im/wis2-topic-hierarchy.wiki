@@ -11,7 +11,7 @@ WTH levels 4/5 describe country and centre-id as follows:
 
 # Issues with country
 
-- ubiquitous meaning/role
+- ambiguous meaning/role
   - issuing centre?  PR representation/member? location of data?
 - ambiguous coupling / relationship of centres and countries (one to many)
 - can create numerous permutations of topics

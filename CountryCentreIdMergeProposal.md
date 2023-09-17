@@ -36,6 +36,6 @@ Remove country and base centre-id on reverse hostname notation (starting with TL
 - clearer attribution to the issuing centre
 - reduces WTH by one level
 - WTH validation becomes easier for runtime
-- Same notation and practice as in the WIS 1 and on the internet
+- Same notation and practice as in the WIS 1 and on the internet. Users are already familiar with it and know the centre ids for WIS 1 users.
 
 # Recommendation

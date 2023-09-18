@@ -30,7 +30,7 @@ Remove `country` and define the `centre-id` on reverse hostname notation (starti
 - de.dwd
 - gov.noaa
 - cn.gov.cma
-- ...
+- test.wis2node1
 
 # Benefits
 

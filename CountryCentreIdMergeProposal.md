@@ -1,15 +1,15 @@
 # Proposal for adapting WTH to merge and country and centre-id
 
-2023-09-13
+Date: 2023-09-18
 
 # Overview
 
-WTH levels 4/5 describe country and centre-id as follows:
+WTH levels 4/5 describe `country` and `centre-id` as follows:
 
-- country: Lower case representation of ISO3166 3-letter code. Includes extensions for partner organizations
-- centre-id: Acronym as specified by member and endorsed by the PR of the country and by WMO
+- `country`: Lower case representation of ISO3166 3-letter code. Includes extensions for partner organizations
+- `centre-id`: Acronym as specified by member and endorsed by the PR of the country and by WMO
 
-# Issues with country
+# Issues with `country`
 
 - ambiguous meaning/role
   - issuing centre?  PR representation/member? location of data?
@@ -17,14 +17,15 @@ WTH levels 4/5 describe country and centre-id as follows:
 - can create numerous permutations of topics
 - increase the difficulty to find the datasets users are interested in as they first have to understand from which country and then centre it comes from. For instance, the country code for international organizations is really not obvious for non-knowledgeable users.
 
-
 # Proposal
 
-Remove `country` and base `centre-id` on reverse hostname notation (starting with TLD) into a single compound level.
+Remove `country` and define `centre-id` on reverse hostname notation (starting with TLD) into a single compound level.  In other words, citation authority based on the Internet domain name of the issuing centre.
 
 ## Examples:
 
 - ca.gc.ec.msc
+- uk.gov.metoffice
+- fr.meteo
 - int.eumetsat
 - de.dwd
 - gov.noaa

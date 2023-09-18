@@ -19,7 +19,7 @@ WTH levels 4/5 describe `country` and `centre-id` as follows:
 
 # Proposal
 
-Remove `country` and define `centre-id` on reverse hostname notation (starting with TLD) into a single compound level.  In other words, citation authority based on the Internet domain name of the issuing centre.
+Remove `country` and define the `centre-id` on reverse hostname notation (starting with TLD) into a single compound level.  In other words, the citation authority based on the Internet domain name of the issuing centre.
 
 ## Examples:
 

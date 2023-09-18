@@ -38,4 +38,12 @@ Remove `country` and base `centre-id` on reverse hostname notation (starting wit
 - WTH validation becomes easier for runtime
 - Same notation and practice as in the WIS 1 and on the Web. Users are already familiar with it and know the centre ids for WIS1 users.
 
-# Recommendation
+
+# Implications
+
+- dotted notation may opr may not be problematic for AMQP-based implementation
+  - however, MQTT is the requirement for WIS2
+
+# Change management
+
+- Update to WIS2 Nodes, Global Brokers, and clients

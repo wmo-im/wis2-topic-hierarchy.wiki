@@ -42,8 +42,8 @@ Remove `country` and define the `centre-id` on reverse hostname notation (starti
 
 # Implications
 
-- dotted notation may opr may not be problematic for AMQP-based implementation
-  - however, MQTT is the requirement for WIS2
+- dotted notation may opr may not be problematic for AMQP-based implementations
+  - however, MQTT is the requirement for WIS2, so this is an implementation detail
 
 # Change management
 

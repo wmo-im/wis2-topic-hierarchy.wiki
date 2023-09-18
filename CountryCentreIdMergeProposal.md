@@ -15,12 +15,12 @@ WTH levels 4/5 describe country and centre-id as follows:
   - issuing centre?  PR representation/member? location of data?
 - ambiguous coupling / relationship of centres and countries (one to many)
 - can create numerous permutations of topics
-- increase the difficulty to find the datasets users are interested in as they first have to understand from which country and then centre it comes from. For instance the country code for international organisation is really not obvious for non knowledgeable users.
+- increase the difficulty to find the datasets users are interested in as they first have to understand from which country and then centre it comes from. For instance, the country code for international organizations is really not obvious for non-knowledgeable users.
 
 
 # Proposal
 
-Remove country and base centre-id on reverse hostname notation (starting with TLD) into a single compound level
+Remove `country` and base `centre-id` on reverse hostname notation (starting with TLD) into a single compound level.
 
 ## Examples:
 
@@ -36,6 +36,6 @@ Remove country and base centre-id on reverse hostname notation (starting with TL
 - clearer attribution to the issuing centre
 - reduces WTH by one level
 - WTH validation becomes easier for runtime
-- Same notation and practice as in the WIS 1 and on the internet. Users are already familiar with it and know the centre ids for WIS 1 users.
+- Same notation and practice as in the WIS 1 and on the Web. Users are already familiar with it and know the centre ids for WIS1 users.
 
 # Recommendation

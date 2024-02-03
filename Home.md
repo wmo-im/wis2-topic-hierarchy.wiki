@@ -1,1 +1,3 @@
-Welcome to the wis2-topic-hierarchy wiki!
+# WIS2 Topic Hierarchy
+
+- [Release process](ReleaseProcess)

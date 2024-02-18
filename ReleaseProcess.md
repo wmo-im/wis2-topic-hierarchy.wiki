@@ -22,7 +22,7 @@ The following steps are taken when creating a WTH release:
   git tag -a LETTER -m 'tagging release LETTER'
   git push --tags
   ```
-5. Create release zip
+3. Create release zip
 ```bash
 # build specification document
 cd standard
@@ -41,7 +41,7 @@ cp standard/wis2-topic-hierarchy.pdf release/n/standard/wth-LETTER.pdf
 cd release
 zip -r wis2-topic-hierarchy-n.zip LETTER
 ```
-6. Create a release on GitHub.
+4. Create a release on GitHub.
 
 - Go to https://github.com/wmo-im/wis2-topic-hierarchy/releases
 - Click 'Draft a new release'

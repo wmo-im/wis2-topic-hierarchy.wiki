@@ -8,7 +8,7 @@ The WTH is managed in GitHub as a working area upstream of the WMO publication p
 The convention used is `x.y.z-STAGE-YYYY-MM-DD`, where:
 - `x.y.z` is the version (e.g. `2.0.0`)
 - `STAGE` is the stage of the document (`DRAFT`, `FINAL`)
-- `YYYY-MM-DD` is the year month date of the release
+- `YYYY-MM-DD` is the year month day of the release
 
 ## Steps
 

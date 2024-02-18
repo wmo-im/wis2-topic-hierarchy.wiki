@@ -28,14 +28,13 @@ The following steps are taken when creating a WTH release:
   git commit -am 'WMO Secretariat updates'
   git push origin x.y.z-STAGE-YYYY-MM-DD-branch
   ```
-3. Create release tag
+4. Create release tag
 - ensure you are working in the release branch (i.e. `x.y.z-STAGE-YYYY-MM-DD`)
   ```bash
   git tag -a x.y.z-STAGE-YYYY-MM-DD -m 'tagging release x.y.z-STAGE-YYYY-MM-DD'
   git push --tags
   ```
-
-4. Create release zip
+5. Create release zip
 ```bash
 # build specification document
 cd standard
@@ -54,9 +53,7 @@ cp standard/wis2-topic-hierarchy.pdf release/n/standard/wth-n.pdf
 cd release
 zip -r wis2-topic-hierarchy-n.zip n
 ```
-
-
-5. Create a release on GitHub.
+6. Create a release on GitHub.
 
 - Go to https://github.com/wmo-im/wis2-topic-hierarchy/releases
 - Click 'Draft a new release'

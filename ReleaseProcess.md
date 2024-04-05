@@ -31,6 +31,7 @@ This directory contains the following artifacts for the WIS2 Topic Hierarchy (WT
 
 - bundle/wis2-topic-hierarchy-a.zip: CSVs of all topics
 - standard: Draft PDF copy of the standard with Abstract Test Suite (ATS)
+- Zip file of the above artifacts
 
 The official standard will be published in the Manual on the WMO Information System (WMO-No. 1060), Volume II, Appendix D. 
 [https://library.wmo.int/idurl/4/68731]. 

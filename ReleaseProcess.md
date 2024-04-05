@@ -22,7 +22,24 @@ The following steps are taken when creating a WIS2 Topic Hierarchy release:
   git tag -a LETTER -m 'tagging release LETTER'
   git push --tags
   ```
-3. Create release zip
+3. Create `README.txt`
+
+Create the following file in `/tmp/README.txt`:
+
+```
+This directory contains the following artifacts for the WIS2 Topic Hierarchy (WTH), version a (draft):
+
+- bundle/wis2-topic-hierarchy-a.zip: CSVs of all topics
+- standard: Draft PDF copy of the standard with Abstract Test Suite (ATS)
+- wth-LETTER.zip: Zip file of the above artifacts 
+
+The official standard will be published in the Manual on the WMO Information System (WMO-No. 1060), Volume II, Appendix D. 
+[https://library.wmo.int/idurl/4/68731]. 
+
+The official topics will be published at https://codes.wmo.int/wis/topic-hierarchy.
+```
+
+4. Create release zip
 ```bash
 # build specification document
 cd standard
@@ -37,11 +54,12 @@ cd release/LETTER
 mkdir standard bundle
 cd ../..
 cp /tmp/wis2-topic-hierarchy-LETTER-bundle.zip release/LETTER/bundle/wis2-topic-hierarchy-LETTER.zip
+mv /tmp/README.txt release/LETTER
 cp standard/wis2-topic-hierarchy.pdf release/LETTER/standard/wis2-topic-hierarchy-LETTER.pdf
 cd release
 zip -r wis2-topic-hierarchy-LETTER.zip LETTER
 ```
-4. Create a release on GitHub.
+5. Create a release on GitHub.
 
 - Go to https://github.com/wmo-im/wis2-topic-hierarchy/releases
 - Click 'Draft a new release'

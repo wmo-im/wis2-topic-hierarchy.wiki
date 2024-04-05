@@ -37,7 +37,7 @@ cd release/LETTER
 mkdir standard bundle
 cd ../..
 cp /tmp/wis2-topic-hierarchy-LETTER-bundle.zip release/LETTER/bundle/wis2-topic-hierarchy-LETTER.zip
-cp standard/wis2-topic-hierarchy.pdf release/n/standard/wis2-topic-hierarchy-LETTER.pdf
+cp standard/wis2-topic-hierarchy.pdf release/LETTER/standard/wis2-topic-hierarchy-LETTER.pdf
 cd release
 zip -r wis2-topic-hierarchy-LETTER.zip LETTER
 ```

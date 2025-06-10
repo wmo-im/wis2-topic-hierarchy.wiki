@@ -15,6 +15,7 @@ The following steps are taken when creating a WIS2 Topic Hierarchy release:
 1. Update release version in `main` branch
 - Edit `standard/index.adoc`
   - update the `:version:` tag/marker
+  - update the :copyright: tag/marker (i.e. 2024-2025, 2024-2026, etc.)
 - Commit to `main` branch
   - `git commit -m 'update release version LETTER' standard/index.adoc`
 2. Create release tag
@@ -29,7 +30,7 @@ Create the following file in `/tmp/README.txt`:
 ```
 This directory contains the following artifacts for the WIS2 Topic Hierarchy (WTH), version a (draft):
 
-- bundle/wis2-topic-hierarchy-a.zip: CSVs of all topics
+- `bundle/wis2-topic-hierarchy-a.zip`: CSVs of all topics
 - standard: Draft PDF copy of the standard with Abstract Test Suite (ATS)
 - Zip file of the above artifacts
 

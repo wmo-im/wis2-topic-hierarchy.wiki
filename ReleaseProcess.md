@@ -60,12 +60,18 @@ zip -r wis2-topic-hierarchy-x.y.z.zip x.y.z
 - Click 'Publish release'
 - Send WMO Secretariat a link to the release
 
-# Managing latest updates
+# Managing latest updates (`a`)
 
-## On any release
-- on any release, update latest LETTER (i.e. `a`)
+WTH `a` always represents the latest approved standard, as well as immediate updates to centre identifiers.  The below describes how to manage WTH `a` releases.
 
-## centre-id updates
+## On any release of WTH
+
+1. Deploy release on schemas.wmo.int server
+  - copy latest WTH x.y.z zipfile to server
+  - cd to directory corresponding to https://schemas.wmo.int/wth/a
+  - run `unzip wth-x.y.z.zip`
+
+## On centre identifier updates
 
 1. Deploy zipfile bundle release https://wmo-im.github.io/wis2-topic-hierarchy/wth-bundle.zip on schemas.wmo.int server
-  - copy zipfile to server, in directory corresponding to https://schemas.wmo.int/wth/a
+  - copy zipfile to server, in directory corresponding to https://schemas.wmo.int/wth/a/bundle

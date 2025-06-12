@@ -6,7 +6,7 @@ The WIS2 Topic Hierarchy is managed in GitHub as a working area upstream of the 
 
 ## Release version convention
 
-The convention used is `LETTER`, where `LETTER` is the alphabetical version of the WIS2 Topic Hierarchy (e.g. `a`, `b`, etc.).
+The convention used is x.y.z, where x.y.z is the version (e.g. 1.0.0)
 
 ## Steps
 
@@ -17,10 +17,10 @@ The following steps are taken when creating a WIS2 Topic Hierarchy release:
   - update the `:version:` tag/marker
   - update the :copyright: tag/marker (i.e. 2024-2025, 2024-2026, etc.)
 - Commit to `main` branch
-  - `git commit -m 'update release version LETTER' standard/index.adoc`
+  - `git commit -m 'update release version x.y.z' standard/index.adoc`
 2. Create release tag
   ```bash
-  git tag -a LETTER -m 'tagging release LETTER'
+  git tag -a x.y.z -m 'tagging release x.y.z'
   git push --tags
   ```
 
@@ -32,30 +32,40 @@ make pdf
 cd ..
 # build bundle
 python3 scripts/generate-bundle.py
-zip -j /tmp/wis2-topic-hierarchy-LETTER-bundle.zip topic-hierarchy/*.csv
+zip -j /tmp/wis2-topic-hierarchy-x.y.z-bundle.zip topic-hierarchy/*.csv
 # setup release
-mkdir -p release/LETTER
-cd release/LETTER
+mkdir -p release/x.y.z
+cd release/x.y.z
 mkdir standard bundle
 cd ../..
-cp /tmp/wis2-topic-hierarchy-LETTER-bundle.zip release/LETTER/bundle/wis2-topic-hierarchy-LETTER.zip
-mv /tmp/README.txt release/LETTER
-cp standard/wis2-topic-hierarchy.pdf release/LETTER/standard/wis2-topic-hierarchy-LETTER.pdf
+cp /tmp/wis2-topic-hierarchy-x.y.z-bundle.zip release/x.y.z/bundle/wis2-topic-hierarchy-x.y.z.zip
+mv /tmp/README.txt release/x.y.z
+cp standard/wis2-topic-hierarchy.pdf release/x.y.z/standard/wis2-topic-hierarchy-x.y.z.pdf
 cd release
-zip -r wis2-topic-hierarchy-LETTER.zip LETTER
+zip -r wis2-topic-hierarchy-x.y.z.zip x.y.z
 ```
 
 4. Deploy release on schemas.wmo.int server
   - copy zipfile to server
   - cd to directory corresponding to https://schemas.wmo.int/wth
-  - run `unzip wth-LETTER.zip`
+  - run `unzip wth-x.y.z.zip`
 
 5. Create a release on GitHub.
 
 - Go to https://github.com/wmo-im/wis2-topic-hierarchy/releases
 - Click 'Draft a new release'
-- Under 'Tag Version' add the relevant release tag (LETTER)
-- Release title should be `LETTER`
+- Under 'Tag Version' add the relevant release tag (x.y.z)
+- Release title should be `x.y.z`
 - TODO: add release description
 - Click 'Publish release'
 - Send WMO Secretariat a link to the release
+
+# Managing latest updates
+
+## On any release
+- on any release, update latest LETTER (i.e. `a`)
+
+## centre-id updates
+
+1. Deploy zipfile bundle release https://wmo-im.github.io/wis2-topic-hierarchy/wth-bundle.zip on schemas.wmo.int server
+  - copy zipfile to server, in directory corresponding to https://schemas.wmo.int/wth/a

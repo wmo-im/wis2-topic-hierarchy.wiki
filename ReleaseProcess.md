@@ -38,8 +38,7 @@ mkdir -p release/x.y.z
 cd release/x.y.z
 mkdir standard bundle
 cd ../..
-cp /tmp/wis2-topic-hierarchy-x.y.z-bundle.zip release/x.y.z/bundle/wis2-topic-hierarchy-x.y.z.zip
-mv /tmp/README.txt release/x.y.z
+cp /tmp/wis2-topic-hierarchy-x.y.z-bundle.zip release/x.y.z/bundle/wis2-topic-hierarchy-x.y.z-bundle.zip
 cp standard/wis2-topic-hierarchy.pdf release/x.y.z/standard/wis2-topic-hierarchy-x.y.z.pdf
 cd release
 zip -r wis2-topic-hierarchy-x.y.z.zip x.y.z

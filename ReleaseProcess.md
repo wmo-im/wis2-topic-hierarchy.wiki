@@ -74,4 +74,4 @@ WTH `a` always represents the latest approved standard, as well as immediate upd
 ## On centre identifier updates
 
 1. Deploy zipfile bundle release https://wmo-im.github.io/wis2-topic-hierarchy/wth-bundle.zip on schemas.wmo.int server
-  - copy zipfile to server, in directory corresponding to https://schemas.wmo.int/wth/a/bundle
+  - copy zipfile to server, in directory corresponding to https://schemas.wmo.int/wth/a/bundle/wis2-topic-hierarchy-bundle-a.zip
